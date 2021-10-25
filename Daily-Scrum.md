@@ -1,0 +1,1 @@
+Daily scrum 기록 페이지입니다.

@@ -2,7 +2,7 @@
 <details>
 <summary><b>🌻 Culture</b></summary>
 <div markdown="1">       
-<b><a href="https://github.com/boostcampwm-2021/web24-boostris/wiki/%5Bscrum%5D-20.10.26">그라운드 룰</a></b>
+<b><a href="https://github.com/boostcampwm-2021/web24-boostris/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0">그라운드 룰</a></b>
 </div>
 </details>
 

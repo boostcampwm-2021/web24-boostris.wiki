@@ -30,7 +30,6 @@
 <details>
 <summary><b>🏃‍♂️ Sprint 회고</b></summary>
 <div markdown="1">       
-<li>[20.10.26](https://github.com/boostcampwm-2021/web24-boostris/wiki/%5Bscrum%5D-20.10.26)</li>
 </div>
 </details>
 

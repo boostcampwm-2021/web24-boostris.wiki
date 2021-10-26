@@ -1,8 +1,11 @@
 
 <details>
 <summary><b>🌻 Culture</b></summary>
-<div markdown="1">       
+<div>       
 <b><a href="https://github.com/boostcampwm-2021/web24-boostris/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0">그라운드 룰</a></b>
+</div>
+<div>       
+<b><a href="https://github.com/boostcampwm-2021/web24-boostris/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98">컨벤션</a></b>
 </div>
 </details>
 

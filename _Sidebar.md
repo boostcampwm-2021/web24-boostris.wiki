@@ -1,11 +1,36 @@
-### 🌻 Culture
 
-### 🌼 Design
+<details>
+<summary><b>🌻 Culture</b></summary>
+<div markdown="1">       
 
-### 🌷 Scrum
-- [20.10.26](https://github.com/boostcampwm-2021/web24-boostris/wiki/%5Bscrum%5D-20.10.26)
+</div>
+</details>
 
-### 🏃‍♀️ Sprint 회의
+<details>
+<summary><b>🌼 Design</b></summary>
+<div markdown="1">       
 
-### 🏃‍♂️ Sprint 회고
+</div>
+</details>
+
+<details>
+<summary><b>🌷 Scrum</b></summary>
+<div markdown="1">       
+<b><a href="https://github.com/boostcampwm-2021/web24-boostris/wiki/%5Bscrum%5D-20.10.26">20.10.26</a></b>
+</div>
+</details>
+
+<details>
+<summary><b>🏃‍♀️ Sprint 회의</b></summary>
+<div markdown="1">       
+
+</div>
+</details>
+
+<details>
+<summary><b>🏃‍♂️ Sprint 회고</b></summary>
+<div markdown="1">       
+<li>[20.10.26](https://github.com/boostcampwm-2021/web24-boostris/wiki/%5Bscrum%5D-20.10.26)</li>
+</div>
+</details>
 

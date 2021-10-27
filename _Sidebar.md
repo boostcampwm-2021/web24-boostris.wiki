@@ -19,7 +19,8 @@
 <details>
 <summary><b>🌷 Scrum</b></summary>
 <div markdown="1">       
-<b><a href="https://github.com/boostcampwm-2021/web24-boostris/wiki/%5Bscrum%5D-20.10.26">20.10.26</a></b>
+<b><a href="https://github.com/boostcampwm-2021/web24-boostris/wiki/%5Bscrum%5D-20.10.26">21.10.26</a></b>
+<b><a href="https://github.com/boostcampwm-2021/web24-boostris/wiki/%5Bscrum%5D-21.10.27">21.10.27</a></b>
 </div>
 </details>
 

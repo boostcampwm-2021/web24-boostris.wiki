@@ -24,4 +24,6 @@
 # Album
 
 ![s](https://user-images.githubusercontent.com/46598292/139169877-27a35a01-6125-4872-a244-bd742379e296.jpeg)
-![s](https://user-images.githubusercontent.com/46598292/139169915-1e88bc46-ad39-406d-acd0-96799e481d9d.jpeg)
+![o](https://user-images.githubusercontent.com/46598292/139170082-cc859753-c26c-47c6-89c2-3a5759de2d78.jpeg)
+![w](https://user-images.githubusercontent.com/46598292/139169968-6156a65f-77f8-4b3a-ab15-32cf4ad9f2d9.jpeg)
+![k](https://user-images.githubusercontent.com/46598292/139170060-f8cc06ac-a5f8-47a7-aabc-3a27ea0d19f3.jpeg)

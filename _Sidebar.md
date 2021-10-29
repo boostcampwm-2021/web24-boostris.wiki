@@ -17,12 +17,12 @@
 </details>
 
 <details>
-<summary><b>🌷 Scrum</b></summary>
+<summary><b>🌷 Daily scrum</b></summary>
 <div markdown="1">       
-<b><a href="https://github.com/boostcampwm-2021/web24-boostris/wiki/%5Bscrum%5D-21.10.26">21.10.26</a></b> <br>
-<b><a href="https://github.com/boostcampwm-2021/web24-boostris/wiki/%5Bscrum%5D-21.10.27">21.10.27</a></b> <br>
-<b><a href="https://github.com/boostcampwm-2021/web24-boostris/wiki/%5Bscrum%5D-21.10.28">21.10.28</a></b> <br>
-<b><a href="https://github.com/boostcampwm-2021/web24-boostris/wiki/%5Bscrum%5D-21.10.29">21.10.29</a></b> <br>
+<b><a href="https://github.com/boostcampwm-2021/web24-boostris/wiki/%5Bscrum%5D-21.10.26">[데일리 스크럼] 21.10.26</a></b> <br>
+<b><a href="https://github.com/boostcampwm-2021/web24-boostris/wiki/%5Bscrum%5D-21.10.27">[데일리 스크럼] 21.10.27</a></b> <br>
+<b><a href="https://github.com/boostcampwm-2021/web24-boostris/wiki/%5Bscrum%5D-21.10.28">[데일리 스크럼] 21.10.28</a></b> <br>
+<b><a href="https://github.com/boostcampwm-2021/web24-boostris/wiki/%5Bscrum%5D-21.10.29">[데일리 스크럼] 21.10.29</a></b> <br>
 </div>
 </details>
 

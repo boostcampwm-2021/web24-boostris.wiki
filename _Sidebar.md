@@ -36,6 +36,6 @@
 <details>
 <summary><b>🏃‍♂️ Sprint 회고</b></summary>
 <div markdown="1">       
-<b><a href="https://github.com/boostcampwm-2021/web24-boostris/wiki/%5B1-%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0%5D---2021.10.29">21.10.29</a></b> <br>
+<b><a href="https://github.com/boostcampwm-2021/web24-boostris/wiki/%5B1-%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0%5D---2021.10.29">[1 주차 회고] 2021.10.29</a></b> <br>
 </div>
 </details>

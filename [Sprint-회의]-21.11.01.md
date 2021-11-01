@@ -17,7 +17,7 @@ B-2. 테트리스 멀티플레이어 기능
 - sprint-1 branch에 pr 보내기
 
 ## 1주차 칸반보드
-https://github.com/boostcampwm-2021/web24-boostris/projects/2
+https://github.com/boostcampwm-2021/web24-boostris/projects/2   
 각자 맡은 label에 해당하는 이슈를 직접 배정하여 작업 진행
 
 ## 데모 시나리오

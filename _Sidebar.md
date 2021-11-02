@@ -23,6 +23,7 @@
 <b><a href="https://github.com/boostcampwm-2021/web24-boostris/wiki/%5BDaily-scrum%5D-21.10.27">[Daily scrum] 21.10.27</a></b> <br>
 <b><a href="https://github.com/boostcampwm-2021/web24-boostris/wiki/%5BDaily-scrum%5D-21.10.28">[Daily scrum] 21.10.28</a></b> <br>
 <b><a href="https://github.com/boostcampwm-2021/web24-boostris/wiki/%5BDaily-scrum%5D-21.10.29">[Daily scrum] 21.10.29</a></b> <br>
+<b><a href="https://github.com/boostcampwm-2021/web24-boostris/wiki/%5BDaily-scrum%5D-21.11.02">[Daily scrum] 21.11.02</a></b> <br>
 </div>
 </details>
 

@@ -34,12 +34,12 @@
     - 사용자 DB 구축 (With 찬호)
     - 라우터 > auth guard 적용
     - 테트리스 코드 리뷰
-    - React Toolkit 스터디
+    - Redux Toolkit 스터디
 - 한찬호
     - naver, google 로그인 완료
     - 사용자 DB 구축 (With 호경)
     - 코드 리펙토링 작업
-    - React Toolkit 적용 방안 고안 및 공부
+    - Redux Toolkit 적용 방안 고안 및 공부
     - 테트리스 코드 및 SRS 이해하기
 
 # Testimonial

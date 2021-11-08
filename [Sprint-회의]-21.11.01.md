@@ -1,4 +1,4 @@
-# 1주차 주간 스프린트 계획 회의
+# 2주차 주간 스프린트 계획 회의
 
 |[J182_전용후](https://github.com/jyh0521)|[J203_채호경](https://github.com/24to26)|[J215_한찬호](https://github.com/ChanHoHan)|[J223_황정빈](https://github.com/jeongbbn)
 |------|------|------|------|
@@ -16,7 +16,7 @@ B-2. 테트리스 멀티플레이어 기능
 ## Git branch 전략
 - sprint-1 branch에 pr 보내기
 
-## 1주차 칸반보드
+## 2주차 칸반보드
 https://github.com/boostcampwm-2021/web24-boostris/projects/2   
 각자 맡은 label에 해당하는 이슈를 직접 배정하여 작업 진행
 

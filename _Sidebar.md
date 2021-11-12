@@ -56,3 +56,9 @@
 <b><a href="https://github.com/boostcampwm-2021/web24-boostris/wiki/%5B%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98-%EC%A4%80%EB%B9%84%5D-21.11.04">[2주차 피어세션] 2021.11.04</a></b> <br>
 </div>
 </details>
+
+<details>
+<summary><b>개발일지</b></summary>
+<div markdown="1">       
+</div>
+</details>

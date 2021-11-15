@@ -12,7 +12,7 @@
 <details>
 <summary><b>🌼 Design</b></summary>
 <div markdown="1">       
-
+<b><a href="https://www.figma.com/file/L74jqi18RdQtEody3LXcZT/Boostris?node-id=165%3A3">디자인</a></b>
 </div>
 </details>
 

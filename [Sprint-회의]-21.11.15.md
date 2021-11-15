@@ -1,4 +1,4 @@
-# 3주차 주간 스프린트 계획 회의
+# 4주차 주간 스프린트 계획 회의
 
 |[J182_전용후](https://github.com/jyh0521)|[J203_채호경](https://github.com/24to26)|[J215_한찬호](https://github.com/ChanHoHan)|[J223_황정빈](https://github.com/jeongbbn)
 |------|------|------|------|

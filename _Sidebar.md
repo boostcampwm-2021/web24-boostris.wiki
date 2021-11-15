@@ -59,7 +59,7 @@
 </details>
 
 <details>
-<summary><b>개발일지</b></summary>
+<summary><b>👩‍💻 개발일지</b></summary>
 <div markdown="1">       
 </div>
 </details>

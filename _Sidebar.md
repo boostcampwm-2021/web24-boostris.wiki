@@ -61,6 +61,6 @@
 <details>
 <summary><b>👩‍💻 개발일지</b></summary>
 <div markdown="1">       
-<b><a href="https://github.com/boostcampwm-2021/web24-boostris/wiki/%5B%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80%5D-%ED%85%8C%ED%8A%B8%EB%A6%AC%EC%8A%A4">[2주차 피어세션] 2021.11.04</a></b> <br>
+<b><a href="https://github.com/boostcampwm-2021/web24-boostris/wiki/%5B%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80%5D-%ED%85%8C%ED%8A%B8%EB%A6%AC%EC%8A%A4">[개발일지] 테트리스</a></b> <br>
 </div>
 </details>

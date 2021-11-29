@@ -45,6 +45,7 @@
 <b><a href="https://github.com/boostcampwm-2021/web24-boostris/wiki/%5BSprint-%ED%9A%8C%EC%9D%98%5D-21.11.08">[Sprint 회의] 21.11.08</a></b> <br>
 <b><a href="https://github.com/boostcampwm-2021/web24-boostris/wiki/%5BSprint-%ED%9A%8C%EC%9D%98%5D-21.11.15">[Sprint 회의] 21.11.15</a></b> <br>
 <b><a href="https://github.com/boostcampwm-2021/web24-boostris/wiki/%5BSprint-%ED%9A%8C%EC%9D%98%5D-21.11.22">[Sprint 회의] 21.11.22</a></b> <br>
+<b><a href="https://github.com/boostcampwm-2021/web24-boostris/wiki/%5BSprint-%ED%9A%8C%EC%9D%98%5D-21.11.29">[Sprint 회의] 21.11.29</a></b> <br>
 </div>
 </details>
 
